@@ -110,11 +110,11 @@
 
 <div align="center">
 
-![Navdeep's GitHub stats](https://github-readme-stats.shion.dev/api?username=navkaur62&theme=radical&hide_border=false&include_all_commits=false&count_private=false)
+![Navdeep's GitHub stats](https://gitshine.com/api?username=navkaur62&theme=radical&hide_border=false&include_all_commits=true)
 
 ![GitHub streak](https://streak-stats.demolab.com/?user=navkaur62&theme=radical&hide_border=false)
 
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=navkaur62&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![Top languages](https://gitshine.com/api/top-langs/?username=navkaur62&theme=radical&hide_border=false&layout=compact&langs_count=8)
 
 </div>
 
